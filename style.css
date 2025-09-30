@@ -1,0 +1,111 @@
+/* Global styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.app-container {
+  background: #ffffffcc;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 800px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+  animation: fadeIn 1s ease;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.list-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input, button {
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+
+#new-list-input {
+  flex: 1;
+  border: 2px solid #66a6ff;
+}
+
+button {
+  background: #66a6ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #4d8cff;
+}
+
+.list {
+  background: #f9f9f9;
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.list h2 {
+  margin: 0 0 10px 0;
+  color: #444;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: background 0.3s;
+}
+
+.task.completed {
+  background: #d4ffd6;
+  text-decoration: line-through;
+}
+
+.task input[type="text"] {
+  border: none;
+  background: transparent;
+  width: 60%;
+}
+
+.task-controls button {
+  margin-left: 5px;
+  background: #eee;
+  color: #333;
+}
+
+.task-controls button:hover {
+  background: #ddd;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
